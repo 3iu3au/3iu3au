@@ -35,9 +35,9 @@ Building reliable, maintainable software with attention to data integrity, secur
 
 I'm continuously learning and improving through real projects.
 
-## 🤝 How I work
+## 🧠 My approach
 
-I use AI-assisted development tools, including ChatGPT, alongside documentation, testing and hands-on problem-solving. I review and test changes, make the project decisions and take responsibility for the software I build.
+I take projects from idea to implementation: researching, designing systems, making technical decisions, solving problems and testing the results. I use the tools that help me work effectively, including AI when useful, but the ideas, direction and responsibility are mine.
 
 ## 🔗 Find me
 
